@@ -18,3 +18,12 @@ mobileLinks.forEach(function (link) {
 // =========================================================
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
+document.getElementById()
+new Date().getFullYear()
+
+const greetBtn = document.getElementById("greet-btn");
+if (greetBtn) {
+  greetBtn.addEventListener("click", () => {
+    alert("Halo! Selamat datang di halaman portofolio saya.");
+  });
+}
